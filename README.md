@@ -10,7 +10,7 @@ Computer Networks Project 2: an 8-router inter-campus network for a university, 
 |------|-------------|
 | `24I-6538_CN_Project2.pkt` | The Packet Tracer network |
 | `24I-6538_CN_Project_report.pdf` | Full report with topology screenshots, configurations and test results |
-| `images/TOPO_left.jpg`, `images/TOPO_right.jpg` | Topology screenshots shown below |
+| `images/TOPO_left.png`, `images/TOPO_right.png` | Topology screenshots shown below |
 
 ## Opening the project
 
