@@ -10,6 +10,7 @@ Computer Networks Project 2: an 8-router inter-campus network for a university, 
 |------|-------------|
 | `24I-6538_CN_Project2.pkt` | The Packet Tracer network |
 | `24I-6538_CN_Project_report.pdf` | Full report with topology screenshots, configurations and test results |
+| `images/TOPO_left.jpg`, `images/TOPO_right.jpg` | Topology screenshots shown below |
 
 ## Opening the project
 
@@ -27,6 +28,14 @@ All 8 routers use the same passwords (stored encrypted with `service password-en
 | Enable secret | `Enable@6538` |
 
 ## Topology
+
+![Left side of the topology](images/TOPO_left.jpg)
+
+*Figure 1: Left side of the topology: Head Office, External, Islamabad (with servers), Lahore and Karachi*
+
+![Right side of the topology](images/TOPO_right.jpg)
+
+*Figure 2: Right side of the topology: Lahore, Karachi, Peshawar, Multan and Faisalabad*
 
 Eight routers connected over serial and Ethernet WAN links:
 
