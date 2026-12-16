@@ -29,11 +29,11 @@ All 8 routers use the same passwords (stored encrypted with `service password-en
 
 ## Topology
 
-![Left side of the topology](images/TOPO_left.jpg)
+![Left side of the topology](images/TOPO_left.png)
 
 *Figure 1: Left side of the topology: Head Office, External, Islamabad (with servers), Lahore and Karachi*
 
-![Right side of the topology](images/TOPO_right.jpg)
+![Right side of the topology](images/TOPO_right.png)
 
 *Figure 2: Right side of the topology: Lahore, Karachi, Peshawar, Multan and Faisalabad*
 
